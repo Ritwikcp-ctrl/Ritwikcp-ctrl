@@ -151,8 +151,8 @@ Cryptography
 
 <!--QUOTE_START-->
 ```
-"Ideas are easy. Execution is everything."
-                                              — John Doerr, Investor
+"If you don't build your dream, someone else will hire you to help build theirs."
+                                              — Dhirubhai Ambani, Founder, Reliance
 ```
 <!--QUOTE_END-->
 
